@@ -1,6 +1,3 @@
-'use client'
-
-import { useState } from 'react'
 import {
   ArrowDown,
   ArrowRight,
@@ -10,11 +7,10 @@ import {
   Dna,
   FlaskConical,
   Mail,
-  Menu,
   Orbit,
   Sparkles,
-  X,
 } from 'lucide-react'
+import { DomainHeader } from '@/components/domain-header'
 
 const email = 'abdelali.domains@gmail.com'
 const subject = 'MolecularOS.com Acquisition Inquiry'
@@ -124,34 +120,6 @@ function AcquisitionLink({ children, className = '' }: { children: React.ReactNo
     <a className={className} href={mailto}>
       {children}
     </a>
-  )
-}
-
-function Header() {
-  const [open, setOpen] = useState(false)
-  const links = [
-    ['Opportunity', '#opportunity'],
-    ['Industries', '#industries'],
-    ['About the domain', '#about'],
-    ['FAQ', '#faq'],
-  ]
-
-  return (
-    <header className="site-header">
-      <a className="brand" href="#top" aria-label="MolecularOS home">
-        <span className="brand-mark"><Atom aria-hidden="true" /></span>
-        <span>Molecular<span className="brand-light">OS</span></span>
-      </a>
-      <nav className={`desktop-nav${open ? ' is-open' : ''}`} aria-label="Main navigation">
-        {links.map(([label, href]) => (
-          <a key={label} href={href} onClick={() => setOpen(false)}>{label}</a>
-        ))}
-        <AcquisitionLink className="header-cta">Inquire <ArrowRight aria-hidden="true" /></AcquisitionLink>
-      </nav>
-      <button className="mobile-menu" type="button" aria-expanded={open} aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}>
-        {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
-      </button>
-    </header>
   )
 }
 
@@ -351,7 +319,7 @@ export function DomainLanding() {
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-      <Header />
+      <DomainHeader mailto={mailto} />
       <Hero />
       <Opportunity />
       <Industries />
