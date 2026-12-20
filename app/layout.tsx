@@ -8,27 +8,12 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://molecularos.com'),
-  title: 'MolecularOS.com – Premium Biotechnology & Molecular AI Domain for Sale',
+  title: 'MolecularOS.com — Domain Name Offered for Acquisition',
   description:
-    'Acquire MolecularOS.com, a premium .COM domain with branding potential for biotechnology, molecular AI, computational biology and scientific software companies.',
+    'MolecularOS.com is a .COM domain name offered for acquisition. Potential branding applications include molecular science, biotechnology, computational biology, and scientific software.',
   applicationName: 'MolecularOS.com',
-  keywords: [
-    'MolecularOS.com for sale',
-    'molecular domain for sale',
-    'biotechnology domain for sale',
-    'molecular AI domain',
-    'life sciences domain name',
-    'computational biology domain',
-    'scientific software domain name',
-    'premium biotech domain',
-    'molecular technology brand name',
-    'bioinformatics domain name',
-    'premium biotechnology domain names',
-    'domains for biotech startups',
-    'scientific SaaS domain names',
-    'DeepTech domains for sale',
-  ],
   alternates: { canonical: '/' },
+  category: 'Domain name for sale',
   openGraph: {
     type: 'website',
     url: 'https://molecularos.com/',

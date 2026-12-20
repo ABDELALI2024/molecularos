@@ -4,7 +4,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
       url: 'https://molecularos.com/',
-      lastModified: new Date('2026-12-15'),
+      lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1,
     },
