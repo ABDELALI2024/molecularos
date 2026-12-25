@@ -12,7 +12,7 @@ import {
 } from 'lucide-react'
 import { DomainHeader } from '@/components/domain-header'
 
-const email = 'abdelali.domains@gmail.com'
+const email = 'contact@molecularos.com'
 const subject = 'MolecularOS.com Acquisition Inquiry'
 const body = `Hello,\n\nI am interested in acquiring MolecularOS.com.\n\nPlease provide further information about availability and acquisition terms.\n\nBest regards,`
 const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
@@ -296,10 +296,11 @@ export function DomainLanding() {
           name: 'MolecularOS.com',
           description: 'A .COM domain name offered for acquisition. It is not an existing company, product, or operating system.',
           url: 'https://molecularos.com/',
+          email,
           potentialAction: {
             '@type': 'CommunicateAction',
             name: 'Ask about domain availability and acquisition terms',
-            target: 'mailto:abdelali.domains@gmail.com?subject=MolecularOS.com%20Acquisition%20Inquiry',
+            target: `mailto:${email}?subject=${encodeURIComponent(subject)}`,
           },
         },
         about: ['Molecular science', 'Biotechnology', 'Computational biology', 'Molecular AI', 'Scientific software'],
