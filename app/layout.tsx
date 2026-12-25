@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     images: ['/molecular-network.png'],
   },
   robots: { index: true, follow: true },
+  other: { contact: 'contact@molecularos.com' },
 }
 
 export const viewport: Viewport = {
