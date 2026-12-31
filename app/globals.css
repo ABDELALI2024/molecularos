@@ -20,6 +20,7 @@
   --surface-raised: #102233;
   --muted: #99aab9;
   --cyan: #5ee1e6;
+  --escrow: #6fd6ab;
   --line: rgba(190, 220, 238, 0.13);
   --font-heading: var(--font-geist-sans);
   --font-body: var(--font-geist-sans);
@@ -65,6 +66,10 @@ button { font: inherit; }
 .button--quiet { border-color: rgba(196, 218, 231, .25); background: rgba(7, 17, 28, .35); color: var(--foreground); }
 .button--quiet:hover, .button--outline:hover { border-color: var(--cyan); }
 .button-arrow { color: var(--cyan); }
+.escrow-note { display: flex; align-items: flex-start; gap: 8px; max-width: 430px; margin: 16px 0 0; color: #8ea5b3; font-size: 11px; line-height: 1.55; }
+.escrow-note svg { flex: 0 0 auto; width: 14px; height: 14px; margin-top: 2px; color: var(--escrow); stroke-width: 1.8; }
+.escrow-note--centered { justify-content: center; margin: 16px auto 0; text-align: left; }
+.escrow-note + .hero-note { margin-top: 12px; }
 .hero-note { display: flex; align-items: center; gap: 11px; margin-top: 22px; color: #8093a2; font-size: 11px; }
 .note-rule { width: 24px; height: 1px; background: #5ee1e6; }
 .hero-caption { position: absolute; right: clamp(24px, 7.4vw, 112px); bottom: 27px; left: clamp(24px, 7.4vw, 112px); display: flex; justify-content: space-between; color: #79909f; font-family: var(--font-geist-mono), monospace; font-size: 9px; letter-spacing: .14em; }

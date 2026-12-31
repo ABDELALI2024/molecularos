@@ -8,13 +8,14 @@ import {
   FlaskConical,
   Mail,
   Orbit,
+  ShieldCheck,
   Sparkles,
 } from 'lucide-react'
 import { DomainHeader } from '@/components/domain-header'
 
 const email = 'contact@molecularos.com'
-const subject = 'MolecularOS.com Acquisition Inquiry'
-const body = `Hello,\n\nI am interested in acquiring MolecularOS.com.\n\nPlease provide further information about availability and acquisition terms.\n\nBest regards,`
+const subject = 'Inquiry regarding MolecularOS.com'
+const body = `Hello Abdelali,\n\nI am interested in acquiring MolecularOS.com. Please share your pricing details and the Escrow transfer process.\n\nBest regards,`
 const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 
 const useCases = [
@@ -115,6 +116,15 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   )
 }
 
+function EscrowNote({ centered = false }: { centered?: boolean }) {
+  return (
+    <p className={`escrow-note${centered ? ' escrow-note--centered' : ''}`}>
+      <ShieldCheck aria-hidden="true" />
+      <span>Secure domain transfer available via Escrow.com (buyer protection &amp; safe handover).</span>
+    </p>
+  )
+}
+
 function AcquisitionLink({ children, className = '' }: { children: React.ReactNode; className?: string }) {
   return (
     <a className={className} href={mailto}>
@@ -137,6 +147,7 @@ function Hero() {
           <AcquisitionLink className="button button--primary">Acquire this domain <ArrowRight aria-hidden="true" /></AcquisitionLink>
           <AcquisitionLink className="button button--quiet">Make an offer <span className="button-arrow">↗</span></AcquisitionLink>
         </div>
+        <EscrowNote />
         <div className="hero-note"><span className="note-rule" /> Available for acquisition, subject to owner confirmation</div>
       </div>
       <div className="hero-caption"><span>MOLECULAR SCIENCE / DIGITAL IDENTITY</span><span>01 — 04</span></div>
@@ -237,6 +248,7 @@ function Acquisition() {
           <AcquisitionLink className="button button--outline">Make an offer</AcquisitionLink>
           <AcquisitionLink className="button button--outline">Contact the owner</AcquisitionLink>
         </div>
+        <EscrowNote centered />
         <p className="acquisition-availability">Availability and acquisition terms are confirmed by the domain owner. No asking price is listed.</p>
       </div>
       <div className="acquisition-orbit" aria-hidden="true"><span /><span /><span /><span /><span /></div>
@@ -265,7 +277,7 @@ function Footer() {
     <footer className="site-footer">
       <a className="brand" href="#top"><span className="brand-mark"><Atom aria-hidden="true" /></span><span>Molecular<span className="brand-light">OS</span></span></a>
       <p>Premium domain for sale. Not an existing product or operating system.</p>
-      <a className="footer-email" href={`mailto:${email}?subject=${encodeURIComponent(subject)}`}><Mail aria-hidden="true" /> {email}</a>
+      <a className="footer-email" href={mailto}><Mail aria-hidden="true" /> {email}</a>
       <span className="footer-copyright">© {new Date().getFullYear()} MolecularOS.com</span>
     </footer>
   )
@@ -300,7 +312,7 @@ export function DomainLanding() {
           potentialAction: {
             '@type': 'CommunicateAction',
             name: 'Ask about domain availability and acquisition terms',
-            target: `mailto:${email}?subject=${encodeURIComponent(subject)}`,
+            target: mailto,
           },
         },
         about: ['Molecular science', 'Biotechnology', 'Computational biology', 'Molecular AI', 'Scientific software'],
