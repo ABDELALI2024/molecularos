@@ -8,13 +8,14 @@ import {
   FlaskConical,
   Mail,
   Orbit,
+  ShieldCheck,
   Sparkles,
 } from 'lucide-react'
 import { DomainHeader } from '@/components/domain-header'
 
 const email = 'contact@molecularos.com'
-const subject = 'MolecularOS.com Acquisition Inquiry'
-const body = `Hello,\n\nI am interested in acquiring MolecularOS.com.\n\nPlease provide further information about availability and acquisition terms.\n\nBest regards,`
+const subject = 'Inquiry regarding MolecularOS.com'
+const body = `Hello Abdelali,\n\nI am interested in acquiring MolecularOS.com. Please share your pricing details and the Escrow transfer process.\n\nBest regards,`
 const mailto = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 
 const useCases = [
@@ -237,6 +238,7 @@ function Acquisition() {
           <AcquisitionLink className="button button--outline">Make an offer</AcquisitionLink>
           <AcquisitionLink className="button button--outline">Contact the owner</AcquisitionLink>
         </div>
+        <p className="escrow-note"><ShieldCheck aria-hidden="true" /> Secure domain transfer available via Escrow.com (buyer protection &amp; safe handover).</p>
         <p className="acquisition-availability">Availability and acquisition terms are confirmed by the domain owner. No asking price is listed.</p>
       </div>
       <div className="acquisition-orbit" aria-hidden="true"><span /><span /><span /><span /><span /></div>

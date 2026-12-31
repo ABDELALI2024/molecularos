@@ -130,6 +130,8 @@ button { font: inherit; }
 .acquisition-content > p:not(.acquisition-availability) { max-width: 530px; margin: 0 auto; color: #aebfcb; line-height: 1.8; }
 .acquisition-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 29px; }
 .button--outline { border-color: rgba(196,218,231,.27); background: rgba(7,17,28,.18); color: #e3edf2; }
+.escrow-note { display: flex; align-items: center; justify-content: center; gap: 8px; margin: 18px auto 0; max-width: 440px; color: #8fd3b6; font-size: 11px; line-height: 1.5; text-wrap: balance; }
+.escrow-note svg { width: 14px; height: 14px; flex: none; stroke-width: 1.7; }
 .acquisition-availability { margin: 20px 0 0; color: #8294a0; font-size: 10px; }
 .acquisition-orbit { position: absolute; right: 9%; top: 12%; width: 230px; height: 230px; border: 1px solid rgba(94,225,230,.08); border-radius: 50%; transform: scaleY(.45) rotate(-24deg); }
 .acquisition-orbit span { position: absolute; width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); opacity: .65; }
